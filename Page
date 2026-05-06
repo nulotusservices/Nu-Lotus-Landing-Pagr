@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Nu Lotus Mobile Auto Spa | Premium Car Detailing Atlanta, GA</title>
+<meta name="description" content="Nu Lotus Mobile Auto Spa — premium mobile auto detailing serving the Atlanta Metro area. We come to your home or office. Book online today. Serving Buckhead, Sandy Springs, Alpharetta, Milton, Vinings and more.">
+<meta name="keywords" content="mobile auto detailing Atlanta, car detailing Atlanta, mobile car wash Atlanta, luxury car detailing Atlanta, auto spa Atlanta, Buckhead car detailing, Alpharetta mobile detailing">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Nu Lotus Mobile Auto Spa | Atlanta's Premium Mobile Detailing">
+<meta property="og:description" content="Premium auto detailing at your home or office. Serving the Atlanta Metro area.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400&family=Josefin+Sans:wght@300;400;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#040E1C;--deep:#071A30;--royal:#0C2548;
+  --ocean:#1560B8;--mid:#1E88E5;--sky:#42A5F5;
+  --aqua:#64B5F6;--light:#BBDEFB;--foam:#E8F4FD;
+  --indigo:#1A237E;--il:#7986CB;
+  --text:#ffffff;--muted:rgba(255,255,255,0.72);
+  --border:rgba(100,181,246,0.13);--r:16px;
+  --tg:linear-gradient(135deg,#E8F4FD,#64B5F6,#1560B8);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:'DM Sans',sans-serif;font-weight:300;overflow-x:hidden}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-thumb{background:var(--ocean);border-radius:2px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;transition:background .3s}
+nav.solid{background:rgba(4,14,28,.97);border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+.nav-brand{display:flex;flex-direction:column;line-height:1.15}
+.nav-nu{font-family:'Raleway',sans-serif;font-size:19px;font-weight:200;letter-spacing:6px;text-transform:uppercase;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-sub{font-size:9px;font-weight:300;letter-spacing:4px;color:rgba(255,255,255,.65);text-transform:uppercase}
+.nav-btn{font-size:13px;font-weight:500;color:#fff;border:1.5px solid rgba(100,181,246,.4);border-radius:100px;padding:9px 22px;text-decoration:none;background:transparent;transition:all .25s;letter-spacing:.5px;cursor:pointer;font-family:'DM Sans',sans-serif}
+.nav-btn:hover{background:var(--ocean);border-color:var(--ocean)}
+
+/* HERO — square on mobile */
+.hero{
+  height:100vw;max-height:500px;min-height:320px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+  padding:70px 28px 32px;text-align:center;
+}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 90% 70% at 50% 0%,rgba(21,96,184,.52) 0%,transparent 70%),radial-gradient(ellipse 60% 50% at 5% 50%,rgba(26,35,126,.28) 0%,transparent 55%),var(--ink)}
+.stars{position:absolute;inset:0;pointer-events:none;z-index:1}
+.star{position:absolute;border-radius:50%;background:#fff;animation:twinkle ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.06}50%{opacity:.55}}
+.hero-body{position:relative;z-index:5;width:100%;max-width:360px;margin:0 auto}
+.lotus-svg{width:36px;height:36px;margin-bottom:8px;display:inline-block;opacity:0;animation:fin .5s ease forwards .1s,float 5s ease-in-out 1s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hero-headline{
+  font-family:'Raleway',sans-serif;font-weight:200;
+  font-size:clamp(26px,7.5vw,40px);
+  letter-spacing:1.5px;line-height:1.2;text-transform:uppercase;
+  margin-bottom:8px;opacity:0;animation:fup .6s ease forwards .3s;
+  white-space:nowrap;
+}
+@media(max-width:360px){.hero-headline{font-size:22px;white-space:normal}}
+.hero-headline .line1{display:block;color:#fff}
+.hero-headline .line2{display:block;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-tagline{font-size:11px;font-weight:300;color:rgba(255,255,255,.65);letter-spacing:3px;text-transform:uppercase;line-height:1.7;margin-bottom:20px;opacity:0;animation:fin .6s ease forwards .55s}
+.hero-cta{display:inline-block;background:linear-gradient(135deg,var(--ocean),var(--mid));color:#fff;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:2px;text-transform:uppercase;padding:13px 38px;border-radius:100px;text-decoration:none;border:none;cursor:pointer;box-shadow:0 5px 22px rgba(21,96,184,.4);transition:all .3s;border-bottom:2px solid rgba(100,181,246,.4);opacity:0;animation:fin .6s ease forwards .78s}
+.hero-cta:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(21,96,184,.55)}
+
+/* SHARED */
+.page-sec{padding:44px 18px}
+.si{max-width:520px;margin:0 auto}
+.sec-title{font-family:'Josefin Sans',sans-serif;font-size:clamp(20px,5vw,28px);font-weight:600;letter-spacing:1px;display:block;text-align:center;margin-bottom:14px;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.s-sub{font-family:'DM Sans',sans-serif;font-size:14px;color:rgba(255,255,255,.72);line-height:1.75;font-weight:300}
+
+/* WHY */
+.why-sec{padding:44px 18px;background:linear-gradient(180deg,rgba(7,26,48,.6),rgba(4,14,28,.95))}
+.why-stack{display:flex;flex-direction:column;gap:10px;max-width:520px;margin:0 auto}
+.why-card{padding:20px 22px;border:1px solid var(--border);border-radius:var(--r);transition:filter .25s}
+.why-card:nth-child(1){background:rgba(21,96,184,.2)}
+.why-card:nth-child(2){background:rgba(13,60,130,.28)}
+.why-card:nth-child(3){background:rgba(7,32,84,.38)}
+.why-card:hover{filter:brightness(1.09)}
+.wc-title{font-family:'Josefin Sans',sans-serif;font-size:17px;font-weight:600;margin-bottom:8px;text-align:center;letter-spacing:1px;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.wc-body{font-size:14px;color:#fff;line-height:1.72;font-weight:300}
+
+/* SERVICES */
+.svc-sec{padding:44px 18px;background:linear-gradient(180deg,rgba(4,14,28,.98),rgba(7,26,48,.5),rgba(4,14,28,.98))}
+.svc-block{margin-bottom:0}
+.svc-gap{margin-top:32px}
+.svc-name-header{font-family:'Josefin Sans',sans-serif;font-size:22px;font-weight:600;letter-spacing:1px;margin-bottom:6px;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* Vehicle size label */
+.size-label{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:400;color:rgba(255,255,255,.5);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;display:block}
+
+.price-pills{display:flex;gap:8px;margin-bottom:12px}
+.price-pill{flex:1;background:rgba(21,96,184,.14);border:1px solid rgba(100,181,246,.18);border-radius:12px;padding:11px 8px;text-align:center;cursor:pointer;transition:all .25s;user-select:none}
+.price-pill:hover{border-color:var(--aqua);background:rgba(21,96,184,.25)}
+.price-pill.sel{border-color:var(--sky);background:rgba(21,96,184,.3);box-shadow:0 0 0 1px var(--sky) inset}
+.pp-type{font-size:10px;letter-spacing:2px;color:rgba(255,255,255,.65);text-transform:uppercase;margin-bottom:4px;font-weight:400}
+.pp-price{font-family:'Raleway',sans-serif;font-size:22px;font-weight:200;letter-spacing:1px;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.svc-card{background:rgba(10,28,58,.78);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+.svc-row{padding:15px 20px;border-bottom:1px solid rgba(100,181,246,.07);transition:background .25s}
+.svc-row:last-of-type{border-bottom:none}
+.svc-row:hover{background:rgba(21,96,184,.08)}
+.svc-row-title{font-family:'Josefin Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;letter-spacing:.5px;margin-bottom:4px}
+.svc-row-desc{font-size:13px;color:rgba(255,255,255,.68);line-height:1.5;font-weight:300}
+.svc-time-row{padding:11px 20px;background:rgba(4,14,28,.4);font-size:11px;letter-spacing:1.5px;color:rgba(255,255,255,.55);text-transform:uppercase;font-weight:400;border-top:1px solid rgba(100,181,246,.06)}
+.book-btn{display:block;width:100%;margin-top:12px;background:linear-gradient(135deg,#1E88E5,#42A5F5);color:#fff;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;letter-spacing:2px;text-transform:uppercase;text-align:center;padding:15px;border-radius:100px;border:none;cursor:pointer;text-decoration:none;box-shadow:0 6px 22px rgba(30,136,229,.38);transition:all .3s;border-bottom:2px solid rgba(100,181,246,.45)}
+.book-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(30,136,229,.52)}
+
+/* ADDONS */
+.addon-block{margin-bottom:10px}
+.addon-card{background:rgba(10,28,58,.78);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+.addon-inner{display:flex;justify-content:space-between;align-items:flex-start;padding:18px 20px;gap:14px}
+.addon-branded{font-family:'Josefin Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;letter-spacing:.5px;margin-bottom:4px}
+.addon-category{font-size:13px;color:var(--aqua);font-weight:300;font-style:italic;margin-bottom:4px}
+.addon-desc{font-size:13px;color:rgba(255,255,255,.65);line-height:1.5;font-weight:300}
+.addon-price{font-family:'Raleway',sans-serif;font-size:22px;font-weight:200;color:var(--aqua);white-space:nowrap;flex-shrink:0;letter-spacing:1px}
+.addon-book{display:block;text-align:center;margin:0 20px 16px;background:transparent;border:1.5px solid rgba(100,181,246,.28);color:var(--aqua);font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;padding:11px;border-radius:100px;cursor:pointer;text-decoration:none;transition:all .25s}
+.addon-book:hover{background:rgba(21,96,184,.15);border-color:var(--aqua)}
+
+/* BOOKING */
+.booking-sec{padding:44px 18px 72px;background:linear-gradient(180deg,rgba(4,14,28,.98),rgba(7,26,48,.45),rgba(4,14,28,.98))}
+.form-stack{display:flex;flex-direction:column;gap:10px;max-width:520px;margin:0 auto}
+.fc{background:rgba(10,28,58,.82);border:1px solid var(--border);border-radius:var(--r);padding:22px 20px}
+.fc-title{font-family:'Josefin Sans',sans-serif;font-size:17px;font-weight:600;color:#fff;letter-spacing:1px;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--border);background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.fg{margin-bottom:13px}
+.fl{display:block;font-size:12px;letter-spacing:1.5px;color:rgba(255,255,255,.7);text-transform:uppercase;font-weight:400;margin-bottom:7px}
+.fi,.fs,.ft{width:100%;background:rgba(4,14,28,.7);border:1.5px solid rgba(100,181,246,.15);border-radius:12px;color:#fff;padding:14px 16px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:300;outline:none;transition:all .25s;appearance:none;-webkit-appearance:none}
+.fi:focus,.fs:focus,.ft:focus{border-color:var(--sky);background:rgba(21,96,184,.08);box-shadow:0 0 0 3px rgba(100,181,246,.07)}
+.fi::placeholder{color:rgba(255,255,255,.28)}
+.fs option{background:var(--royal);color:#fff}
+.ft{resize:vertical;min-height:80px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.frow3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+
+.cb-group{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.cb-item{display:flex;align-items:center;gap:14px;padding:14px 16px;background:rgba(4,14,28,.5);border:1.5px solid rgba(100,181,246,.14);border-radius:12px;cursor:pointer;transition:all .25s;user-select:none}
+.cb-item:hover{border-color:rgba(100,181,246,.32);background:rgba(21,96,184,.1)}
+.cb-item.checked{border-color:var(--sky);background:rgba(21,96,184,.16)}
+.cb-box{width:22px;height:22px;border-radius:7px;flex-shrink:0;border:1.5px solid rgba(100,181,246,.3);background:transparent;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.cb-item.checked .cb-box{background:var(--mid);border-color:var(--mid)}
+.cb-check{font-size:12px;color:#fff;opacity:0;transition:opacity .2s}
+.cb-item.checked .cb-check{opacity:1}
+.cb-label{font-size:15px;font-weight:400;color:#fff}
+.cb-price{font-family:'Raleway',sans-serif;font-size:15px;font-weight:300;color:var(--aqua);margin-left:auto;letter-spacing:.5px}
+
+.size-group{display:flex;gap:8px;margin-top:4px}
+.size-btn{flex:1;padding:13px 8px;text-align:center;background:rgba(4,14,28,.5);border:1.5px solid rgba(100,181,246,.14);border-radius:12px;cursor:pointer;transition:all .25s;user-select:none}
+.size-btn:hover{border-color:rgba(100,181,246,.32);background:rgba(21,96,184,.1)}
+.size-btn.sel{border-color:var(--sky);background:rgba(21,96,184,.16)}
+.size-btn-type{font-size:11px;font-weight:400;color:#fff;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.size-btn-price{font-family:'Raleway',sans-serif;font-size:16px;font-weight:200;color:var(--aqua);letter-spacing:.5px}
+
+.sms-row{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;background:rgba(4,14,28,.5);border:1.5px solid rgba(100,181,246,.14);border-radius:12px;cursor:pointer;transition:all .25s;margin-top:4px;user-select:none}
+.sms-row:hover{border-color:rgba(100,181,246,.28)}
+.sms-row.checked{border-color:var(--sky);background:rgba(21,96,184,.12)}
+.sms-text{font-size:14px;color:rgba(255,255,255,.78);line-height:1.6;font-weight:300}
+input[type="date"]{color-scheme:dark}
+
+/* SUMMARY */
+.summary-card{background:rgba(10,28,58,.9);border:1px solid rgba(100,181,246,.22);border-radius:var(--r);padding:22px 20px}
+.summary-title{font-family:'Josefin Sans',sans-serif;font-size:17px;font-weight:600;color:#fff;letter-spacing:1px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border);background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.summary-empty{font-size:14px;color:rgba(255,255,255,.4);font-style:italic;text-align:center;padding:10px 0}
+.summary-line{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid rgba(100,181,246,.06);font-size:14px;color:#fff;font-weight:300}
+.summary-line:last-of-type{border-bottom:none}
+.summary-line-price{font-family:'Raleway',sans-serif;font-size:15px;font-weight:300;color:var(--aqua);letter-spacing:.5px}
+.summary-total{display:flex;justify-content:space-between;align-items:center;padding:14px 0 0;margin-top:6px;border-top:1px solid rgba(100,181,246,.2)}
+.summary-total-label{font-family:'Josefin Sans',sans-serif;font-size:16px;font-weight:600;color:#fff;letter-spacing:1px}
+.summary-total-price{font-family:'Raleway',sans-serif;font-size:28px;font-weight:200;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:1px}
+
+/* CONFIRM NOTE */
+.confirm-note{background:linear-gradient(135deg,rgba(21,96,184,.18),rgba(26,35,126,.14));border:1.5px solid rgba(100,181,246,.28);border-radius:var(--r);padding:20px 22px;margin-bottom:14px}
+.confirm-note-title{font-family:'Josefin Sans',sans-serif;font-size:17px;font-weight:600;color:#fff;letter-spacing:.5px;margin-bottom:8px}
+.confirm-note-body{font-size:15px;color:#fff;line-height:1.75;font-weight:300;opacity:.9}
+
+.f-submit{width:100%;background:linear-gradient(135deg,var(--ocean),var(--mid));color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:18px;border:none;border-radius:100px;cursor:pointer;box-shadow:0 6px 22px rgba(21,96,184,.35);transition:all .3s;border-bottom:2px solid rgba(100,181,246,.45)}
+.f-submit:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(21,96,184,.5)}
+
+.f-success{display:none;text-align:center;padding:48px 16px}
+.f-success .fsi{font-size:52px;margin-bottom:16px}
+.f-success h3{font-family:'Josefin Sans',sans-serif;font-size:24px;margin-bottom:12px;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:1px}
+.f-success p{font-size:16px;color:rgba(255,255,255,.8);line-height:1.85;font-weight:300}
+
+/* FOOTER */
+footer{background:var(--ink);border-top:1px solid var(--border);padding:44px 22px 32px;text-align:center;position:relative}
+footer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,transparent,var(--indigo),var(--ocean),var(--aqua),var(--ocean),var(--indigo),transparent)}
+.f-brand{font-family:'Raleway',sans-serif;font-size:26px;font-weight:200;letter-spacing:8px;text-transform:uppercase;background:var(--tg);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.f-mas{font-size:10px;font-weight:300;letter-spacing:5px;color:rgba(255,255,255,.55);text-transform:uppercase;margin-bottom:16px}
+.f-div{width:40px;height:1px;background:linear-gradient(to right,var(--ocean),var(--aqua));margin:0 auto 16px}
+.f-info{font-size:13px;color:rgba(255,255,255,.58);line-height:2.2;letter-spacing:.3px;font-weight:300}
+.f-info a{color:var(--aqua);text-decoration:none}
+.f-copy{margin-top:24px;font-size:10px;color:rgba(255,255,255,.18);letter-spacing:2px}
+
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes fup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media(max-width:400px){
+  .frow3{grid-template-columns:1fr 1fr}
+  .size-group{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-brand">
+    <span class="nav-nu">Nu Lotus</span>
+    <span class="nav-sub">Mobile Auto Spa</span>
+  </div>
+  <a href="#booking" class="nav-btn">Book Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="stars" id="stars"></div>
+  <div class="hero-body">
+    <svg class="lotus-svg" viewBox="0 0 100 100" fill="none">
+      <g opacity="0.5" stroke="url(#lg)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M50 80 C50 80 38 65 38 50 C38 38 44 28 50 22 C56 28 62 38 62 50 C62 65 50 80 50 80Z"/>
+        <path d="M50 80 C50 80 32 72 26 60 C20 48 24 36 30 30 C38 36 46 46 48 58 C49 65 50 80 50 80Z"/>
+        <path d="M50 80 C50 80 68 72 74 60 C80 48 76 36 70 30 C62 36 54 46 52 58 C51 65 50 80 50 80Z"/>
+        <path d="M50 80 C50 80 28 78 18 68 C10 58 12 44 18 38 C28 42 38 52 42 64 C45 70 50 80 50 80Z"/>
+        <path d="M50 80 C50 80 72 78 82 68 C90 58 88 44 82 38 C72 42 62 52 58 64 C55 70 50 80 50 80Z"/>
+        <path d="M50 80 C50 84 50 90 50 93" opacity="0.28"/>
+        <path d="M32 90 Q50 86 68 90" opacity="0.2"/>
+      </g>
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E8F4FD"/><stop offset="100%" stop-color="#64B5F6"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <h1 class="hero-headline">
+      <span class="line1">Premium Auto Detailing</span>
+      <span class="line2">at Your Home or Office</span>
+    </h1>
+    <p class="hero-tagline">Serving the Atlanta Metro Area</p>
+    <a href="#booking" class="hero-cta">Book Now</a>
+  </div>
+</section>
+
+<!-- WHY NU LOTUS -->
+<section class="why-sec" id="why">
+  <div style="max-width:520px;margin:0 auto">
+    <span class="sec-title reveal">Why Nu Lotus</span>
+    <div class="why-stack">
+      <div class="why-card reveal d1">
+        <div class="wc-title">Purity</div>
+        <div class="wc-body">We use a professional rinseless method that protects your paint, conserves water, and operates quietly — safe for any driveway, garage, or community. Gentle enough for ceramic and graphene coated vehicles.</div>
+      </div>
+      <div class="why-card reveal d2">
+        <div class="wc-title">Luxury</div>
+        <div class="wc-body">Every service is performed with premium products and professional-grade equipment. We treat your vehicle with the care and attention it deserves — protecting your investment and preserving every finish.</div>
+      </div>
+      <div class="why-card reveal d3">
+        <div class="wc-title">Renewal</div>
+        <div class="wc-body">Whether you're maintaining a pristine vehicle or bringing one back to its best — a consistent detail schedule keeps your car looking new and holds its value longer.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="svc-sec" id="services">
+  <div class="si">
+    <div style="margin-bottom:20px;text-align:center" class="reveal">
+      <span class="sec-title">Our Services</span>
+      <p class="s-sub" style="margin-top:6px">All services performed at your location — home, office, or anywhere in the Atlanta Metro area.</p>
+    </div>
+
+    <!-- FULL DETAIL -->
+    <div class="svc-block reveal">
+      <div class="svc-name-header">Full Detail</div>
+      <span class="size-label">Select your vehicle size</span>
+      <div class="price-pills" id="fp-full">
+        <div class="price-pill" onclick="selectSize(this,'fp-full')" data-service="Full Detail — Sedan" data-price="149"><div class="pp-type">Sedan</div><div class="pp-price">$149</div></div>
+        <div class="price-pill" onclick="selectSize(this,'fp-full')" data-service="Full Detail — SUV" data-price="199"><div class="pp-type">SUV</div><div class="pp-price">$199</div></div>
+        <div class="price-pill" onclick="selectSize(this,'fp-full')" data-service="Full Detail — XL/Truck" data-price="249"><div class="pp-type">XL / Truck</div><div class="pp-price">$249</div></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-row"><div class="svc-row-title">Astral Exterior Purification</div><div class="svc-row-desc">Full rinseless exterior wash — safe on all coatings and paint finishes</div></div>
+        <div class="svc-row"><div class="svc-row-title">Eternal Wheel Awakening</div><div class="svc-row-desc">Wheels, tires and wheel wells deep cleaned — safe on all rim types</div></div>
+        <div class="svc-row"><div class="svc-row-title">Complete Interior Rebirth</div><div class="svc-row-desc">Full vacuum and thorough wipe-down of all surfaces, cracks, crevices and trim</div></div>
+        <div class="svc-row"><div class="svc-row-title">Crystal Vision Glass</div><div class="svc-row-desc">Streak-free interior and exterior glass — ammonia-free, safe on all tinted windows</div></div>
+        <div class="svc-time-row">⏱ Service time: 2 – 4 hours</div>
+      </div>
+      <a href="#booking" class="book-btn" onclick="preselect('full')">Book Now</a>
+    </div>
+
+    <!-- EXTERIOR DETAIL ONLY -->
+    <div class="svc-block svc-gap reveal d1">
+      <div class="svc-name-header">Exterior Detail Only</div>
+      <span class="size-label">Select your vehicle size</span>
+      <div class="price-pills" id="fp-ext">
+        <div class="price-pill" onclick="selectSize(this,'fp-ext')" data-service="Exterior Detail — Sedan" data-price="69"><div class="pp-type">Sedan</div><div class="pp-price">$69</div></div>
+        <div class="price-pill" onclick="selectSize(this,'fp-ext')" data-service="Exterior Detail — SUV" data-price="99"><div class="pp-type">SUV</div><div class="pp-price">$99</div></div>
+        <div class="price-pill" onclick="selectSize(this,'fp-ext')" data-service="Exterior Detail — XL/Truck" data-price="124"><div class="pp-type">XL / Truck</div><div class="pp-price">$124</div></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-row"><div class="svc-row-title">Astral Exterior Purification</div><div class="svc-row-desc">Full rinseless exterior wash — body, door jambs, mirrors and trim</div></div>
+        <div class="svc-row"><div class="svc-row-title">Eternal Wheel Awakening</div><div class="svc-row-desc">Wheels, tires and wheel wells cleaned — safe on all rim types</div></div>
+        <div class="svc-row"><div class="svc-row-title">Crystal Vision Glass</div><div class="svc-row-desc">Exterior glass only — streak-free, ammonia-free</div></div>
+        <div class="svc-time-row">⏱ Service time: 1 – 2 hours</div>
+      </div>
+      <a href="#booking" class="book-btn" onclick="preselect('ext')">Book Now</a>
+    </div>
+
+    <!-- PREMIUM ADD-ONS -->
+    <div class="svc-block svc-gap reveal d2">
+      <div class="svc-name-header">Premium Add-Ons</div>
+      <div class="addon-block">
+        <div class="addon-card">
+          <div class="addon-inner">
+            <div>
+              <div class="addon-branded">Luminous Protection Seal</div>
+              <div class="addon-category">Paint Decontamination & Seal</div>
+              <div class="addon-desc">Paint protection for 4 – 12 months</div>
+            </div>
+            <div class="addon-price">$69</div>
+          </div>
+          <a href="#booking" class="addon-book" onclick="preselectAddon('clay')">Add to Booking</a>
+        </div>
+      </div>
+      <div class="addon-block">
+        <div class="addon-card">
+          <div class="addon-inner">
+            <div>
+              <div class="addon-branded">Chamber of the Lotus Leather Service</div>
+              <div class="addon-category">Leather Conditioning</div>
+              <div class="addon-desc">Deep conditioning — cleans, moisturizes and protects all leather surfaces</div>
+            </div>
+            <div class="addon-price">$99</div>
+          </div>
+          <a href="#booking" class="addon-book" onclick="preselectAddon('leather')">Add to Booking</a>
+        </div>
+      </div>
+      <div class="addon-block">
+        <div class="addon-card">
+          <div class="addon-inner">
+            <div>
+              <div class="addon-branded">Mysteries Revealed Throne Restoration</div>
+              <div class="addon-category">Shampoo + Deep Extraction</div>
+              <div class="addon-desc">Carpets and cloth seats — hot-water extraction removes stains, odors and embedded dirt · Dry time 3–5 hrs</div>
+            </div>
+            <div class="addon-price">$149</div>
+          </div>
+          <a href="#booking" class="addon-book" onclick="preselectAddon('shampoo')">Add to Booking</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-sec" id="booking">
+  <div class="si">
+    <div style="margin-bottom:16px;text-align:center" class="reveal">
+      <span class="sec-title">Book Your Appointment</span>
+      <p class="s-sub" style="margin-top:6px">Fill out the form below and we'll reach out within 24 hours.</p>
+    </div>
+
+    <div class="form-stack" id="bookingForm">
+
+      <div class="fc reveal">
+        <div class="fc-title">Contact Details</div>
+        <div class="frow">
+          <div class="fg"><label class="fl">First Name</label><input type="text" class="fi" id="f-fname" placeholder="First name"></div>
+          <div class="fg"><label class="fl">Last Name</label><input type="text" class="fi" id="f-lname" placeholder="Last name"></div>
+        </div>
+        <div class="fg"><label class="fl">Company <span style="opacity:.5;font-size:11px">(optional)</span></label><input type="text" class="fi" id="f-company" placeholder="Company or organization"></div>
+        <div class="fg"><label class="fl">Phone Number</label><input type="tel" class="fi" id="f-phone" placeholder="(404) 000-0000"></div>
+        <div class="fg"><label class="fl">Email <span style="opacity:.5;font-size:11px">(optional)</span></label><input type="email" class="fi" id="f-email" placeholder="your@email.com"></div>
+        <div class="sms-row" onclick="toggleCheck(this)" id="sms-cb">
+          <div class="cb-box"><span class="cb-check">✓</span></div>
+          <div class="sms-text">I agree to receive appointment confirmations and updates via text message.</div>
+        </div>
+      </div>
+
+      <div class="fc reveal d1">
+        <div class="fc-title">Service Type</div>
+        <div class="cb-group">
+          <div class="cb-item" id="cb-full" onclick="toggleServiceCheck(this,'Full Detail')"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Full Detail</span></div>
+          <div class="cb-item" id="cb-ext" onclick="toggleServiceCheck(this,'Exterior Detail Only')"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Exterior Detail Only</span></div>
+          <div class="cb-item" id="cb-clay" onclick="toggleAddonCheck(this,'Decontamination and Seal',69)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Decontamination and Seal</span><span class="cb-price">$69</span></div>
+          <div class="cb-item" id="cb-leather" onclick="toggleAddonCheck(this,'Leather Conditioning',99)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Leather Conditioning</span><span class="cb-price">$99</span></div>
+          <div class="cb-item" id="cb-shampoo" onclick="toggleAddonCheck(this,'Shampoo + Deep Extraction',149)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Shampoo + Deep Extraction</span><span class="cb-price">$149</span></div>
+        </div>
+        <div id="size-selector" style="display:none;margin-top:16px">
+          <label class="fl" style="margin-bottom:10px">Vehicle Size</label>
+          <div class="size-group" id="size-group">
+            <div class="size-btn" onclick="selectSizeForm(this,'Sedan')" data-size="Sedan"><div class="size-btn-type">Sedan</div><div class="size-btn-price" id="sp-sedan">—</div></div>
+            <div class="size-btn" onclick="selectSizeForm(this,'SUV')" data-size="SUV"><div class="size-btn-type">SUV</div><div class="size-btn-price" id="sp-suv">—</div></div>
+            <div class="size-btn" onclick="selectSizeForm(this,'XL / Truck')" data-size="XL / Truck"><div class="size-btn-type">XL / Truck</div><div class="size-btn-price" id="sp-xl">—</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc reveal d2">
+        <div class="fc-title">Vehicle Details</div>
+        <div class="frow3">
+          <div class="fg"><label class="fl">Year</label><input type="text" class="fi" id="f-year" placeholder="2024" maxlength="4" inputmode="numeric"></div>
+          <div class="fg"><label class="fl">Make</label><input type="text" class="fi" id="f-make" placeholder="BMW"></div>
+          <div class="fg"><label class="fl">Model</label><input type="text" class="fi" id="f-model" placeholder="X5"></div>
+        </div>
+        <div class="fg">
+          <label class="fl">Interior Type</label>
+          <div class="cb-group">
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Leather</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Wood Trim</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Vinyl</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Cloth / Fabric</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Other</span></div>
+          </div>
+        </div>
+        <div class="fg" style="margin-top:4px">
+          <label class="fl">Special Instructions <span style="opacity:.5;font-size:11px">(optional)</span></label>
+          <textarea class="ft" id="f-notes" placeholder="Any special requests or notes about your vehicle..."></textarea>
+        </div>
+      </div>
+
+      <div class="fc reveal d1">
+        <div class="fc-title">Location of Vehicle</div>
+        <div class="fg"><label class="fl">Street Address</label><input type="text" class="fi" id="f-street" placeholder="Street address"></div>
+        <div class="fg"><label class="fl">Unit / Suite <span style="opacity:.5;font-size:11px">(optional)</span></label><input type="text" class="fi" id="f-unit" placeholder="Apt, suite, unit, etc."></div>
+        <div class="frow3">
+          <div class="fg"><label class="fl">City</label><input type="text" class="fi" id="f-city" placeholder="City"></div>
+          <div class="fg"><label class="fl">State</label>
+            <select class="fs" id="f-state">
+              <option value="" disabled selected>ST</option>
+              <option>AL</option><option>AR</option><option>FL</option><option selected>GA</option><option>MS</option><option>NC</option><option>SC</option><option>TN</option><option>VA</option>
+              <option disabled>──</option>
+              <option>AK</option><option>AZ</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SD</option><option>TX</option><option>UT</option><option>VT</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option>
+            </select>
+          </div>
+          <div class="fg"><label class="fl">ZIP</label><input type="text" class="fi" id="f-zip" placeholder="ZIP" maxlength="5" inputmode="numeric"></div>
+        </div>
+      </div>
+
+      <div class="fc reveal d2">
+        <div class="fc-title">Your Availability</div>
+        <div class="fg"><label class="fl">Preferred Date</label><input type="date" class="fi" id="f-date"></div>
+        <div class="fg">
+          <label class="fl">Preferred Arrival Time</label>
+          <div class="cb-group">
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Any Time</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Morning (8am – 12pm)</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Afternoon (12pm – 4pm)</span></div>
+            <div class="cb-item" onclick="toggleCheck(this)"><div class="cb-box"><span class="cb-check">✓</span></div><span class="cb-label">Evening (4pm – 7pm)</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-card reveal d3">
+        <div class="summary-title">Order Summary</div>
+        <div id="summary-lines"><div class="summary-empty">Select a service above to see your summary</div></div>
+        <div class="summary-total" id="summary-total" style="display:none">
+          <span class="summary-total-label">Estimated Total</span>
+          <span class="summary-total-price" id="summary-total-price">$0</span>
+        </div>
+      </div>
+
+      <div class="fc reveal d3">
+        <div class="confirm-note">
+          <div class="confirm-note-title">📞 What Happens Next</div>
+          <div class="confirm-note-body">After submitting your request, a Nu Lotus team member will contact you by phone within 24 hours to confirm your appointment date, time, and initiate payment. No payment is required at this time.</div>
+        </div>
+        <button class="f-submit" onclick="submitForm()">SUBMIT MY REQUEST</button>
+      </div>
+
+    </div>
+
+    <div class="f-success" id="formSuccess">
+      <div class="fsi">🪷</div>
+      <h3>Request Received!</h3>
+      <p>Thank you for choosing Nu Lotus Mobile Auto Spa.<br><br>A team member will contact you by phone within 24 hours to confirm your appointment and discuss payment.<br><br>We look forward to serving you.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">Nu Lotus</div>
+  <div class="f-mas">Mobile Auto Spa · Atlanta, Georgia</div>
+  <div class="f-div"></div>
+  <div class="f-info">Atlanta Metro Area, Georgia<br>Buckhead · Sandy Springs · Alpharetta · Milton · Vinings · Brookhaven<br><br><a href="#booking">Book an Appointment</a></div>
+  <div class="f-copy">© 2025 NU LOTUS MOBILE AUTO SPA · ALL RIGHTS RESERVED</div>
+</footer>
+
+<script>
+const se=document.getElementById('stars');
+for(let i=0;i<55;i++){const s=document.createElement('div');s.className='star';const z=.4+Math.random()*1.4;s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${z}px;height:${z}px;animation-duration:${2+Math.random()*4}s;animation-delay:${Math.random()*5}s`;se.appendChild(s);}
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('solid',scrollY>40)});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')})},{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+const prices={'Full Detail':{Sedan:149,SUV:199,'XL / Truck':249},'Exterior Detail Only':{Sedan:69,SUV:99,'XL / Truck':124}};
+let selectedService=null,selectedSize=null,selectedSizePrice=0;
+let addons={clay:false,leather:false,shampoo:false};
+const addonPrices={clay:69,leather:99,shampoo:149};
+const addonNames={clay:'Decontamination and Seal',leather:'Leather Conditioning',shampoo:'Shampoo + Deep Extraction'};
+
+function toggleCheck(el){el.classList.toggle('checked')}
+
+function toggleServiceCheck(el,svc){
+  ['cb-full','cb-ext'].forEach(id=>{const c=document.getElementById(id);if(c&&c!==el)c.classList.remove('checked')});
+  el.classList.toggle('checked');
+  selectedService=el.classList.contains('checked')?svc:null;
+  selectedSize=null;selectedSizePrice=0;
+  updateSizeSelector();updateSummary();
+}
+
+function toggleAddonCheck(el,name,price){
+  el.classList.toggle('checked');
+  const k=Object.keys(addonNames).find(k=>addonNames[k]===name);
+  if(k)addons[k]=el.classList.contains('checked');
+  updateSummary();
+}
+
+function updateSizeSelector(){
+  const ss=document.getElementById('size-selector');
+  if(selectedService){
+    ss.style.display='block';
+    const p=prices[selectedService];
+    document.getElementById('sp-sedan').textContent='$'+p['Sedan'];
+    document.getElementById('sp-suv').textContent='$'+p['SUV'];
+    document.getElementById('sp-xl').textContent='$'+p['XL / Truck'];
+    document.querySelectorAll('#size-group .size-btn').forEach(b=>b.classList.remove('sel'));
+    selectedSize=null;selectedSizePrice=0;
+  } else {ss.style.display='none';}
+}
+
+function selectSizeForm(el,size){
+  document.querySelectorAll('#size-group .size-btn').forEach(b=>b.classList.remove('sel'));
+  el.classList.add('sel');selectedSize=size;
+  selectedSizePrice=selectedService?prices[selectedService][size]||0:0;
+  updateSummary();
+}
+
+function updateSummary(){
+  const lines=document.getElementById('summary-lines');
+  const totalEl=document.getElementById('summary-total');
+  const totalPriceEl=document.getElementById('summary-total-price');
+  let html='';let total=0;let hasItems=false;
+  if(selectedService){
+    if(selectedSize&&selectedSizePrice>0){
+      html+=`<div class="summary-line"><span>${selectedService} — ${selectedSize}</span><span class="summary-line-price">$${selectedSizePrice}</span></div>`;
+      total+=selectedSizePrice;hasItems=true;
+    } else {
+      html+=`<div class="summary-line"><span>${selectedService}</span><span class="summary-line-price" style="opacity:.5;font-size:12px">Select size</span></div>`;
+      hasItems=true;
+    }
+  }
+  Object.keys(addons).forEach(k=>{
+    if(addons[k]){html+=`<div class="summary-line"><span>${addonNames[k]}</span><span class="summary-line-price">$${addonPrices[k]}</span></div>`;total+=addonPrices[k];hasItems=true;}
+  });
+  if(!hasItems){lines.innerHTML='<div class="summary-empty">Select a service above to see your summary</div>';totalEl.style.display='none';}
+  else{lines.innerHTML=html;if(total>0){totalEl.style.display='flex';totalPriceEl.textContent='$'+total;}else{totalEl.style.display='none';}}
+}
+
+function selectSize(el,groupId){
+  document.querySelectorAll('#'+groupId+' .price-pill').forEach(p=>p.classList.remove('sel'));
+  el.classList.add('sel');
+}
+
+function preselect(type){
+  const cbFull=document.getElementById('cb-full');const cbExt=document.getElementById('cb-ext');
+  if(type==='full'){cbFull.classList.add('checked');cbExt.classList.remove('checked');selectedService='Full Detail';}
+  else{cbExt.classList.add('checked');cbFull.classList.remove('checked');selectedService='Exterior Detail Only';}
+  selectedSize=null;selectedSizePrice=0;updateSizeSelector();updateSummary();
+}
+
+function preselectAddon(key){
+  const el=document.getElementById('cb-'+key);
+  if(el){el.classList.add('checked');addons[key]=true;updateSummary();}
+}
+
+async function submitForm(){
+  const data={
+    'First Name':document.getElementById('f-fname').value,
+    'Last Name':document.getElementById('f-lname').value,
+    'Company':document.getElementById('f-company').value||'N/A',
+    'Phone':document.getElementById('f-phone').value,
+    'Email':document.getElementById('f-email').value||'N/A',
+    'SMS Consent':document.getElementById('sms-cb').classList.contains('checked')?'Yes':'No',
+    'Service':selectedService||(document.getElementById('cb-full').classList.contains('checked')?'Full Detail':document.getElementById('cb-ext').classList.contains('checked')?'Exterior Detail Only':'Not selected'),
+    'Vehicle Size':selectedSize||'Not selected',
+    'Add-Ons':Object.keys(addons).filter(k=>addons[k]).map(k=>addonNames[k]).join(', ')||'None',
+    'Estimated Total':'$'+(selectedSizePrice+(addons.clay?69:0)+(addons.leather?99:0)+(addons.shampoo?149:0)),
+    'Vehicle Year':document.getElementById('f-year').value,
+    'Vehicle Make':document.getElementById('f-make').value,
+    'Vehicle Model':document.getElementById('f-model').value,
+    'Special Instructions':document.getElementById('f-notes').value||'None',
+    'Street Address':document.getElementById('f-street').value,
+    'Unit':document.getElementById('f-unit').value||'N/A',
+    'City':document.getElementById('f-city').value,
+    'State':document.getElementById('f-state').value,
+    'ZIP':document.getElementById('f-zip').value,
+    'Preferred Date':document.getElementById('f-date').value
+  };
+  if(!data['Phone']){alert('Please enter your phone number so we can reach you.');return;}
+  const btn=document.querySelector('.f-submit');
+  btn.textContent='SENDING...';btn.disabled=true;
+  try{
+    const res=await fetch('https://formspree.io/f/xldejwqp',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+    if(res.ok){document.getElementById('bookingForm').style.display='none';document.getElementById('formSuccess').style.display='block';document.getElementById('formSuccess').scrollIntoView({behavior:'smooth',block:'center'});}
+    else{btn.textContent='SUBMIT MY REQUEST';btn.disabled=false;alert('Something went wrong. Please try again.');}
+  }catch(e){btn.textContent='SUBMIT MY REQUEST';btn.disabled=false;alert('Connection error. Please check your internet and try again.');}
+}
+</script>
+</body>
+</html>
